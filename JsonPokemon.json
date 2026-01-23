@@ -1,0 +1,80 @@
+{
+    "pokemons": [
+        {
+            "id": 1,
+            "nom": "Bulbasur",
+            "tipus": ["Planta", "veneno"],
+            "pes": "6.9 kg",
+            "altura": "0,7 m",
+            "estadistiques": {
+                "velocitat": 3,
+                "fortalesa": 3,
+                "presicio": 4,
+                "resistencia": 4
+            },
+            "moviments": [
+                {
+                    "nom": "Latigo cepa",
+                    "descripcio": "Ataca amb vinyes que surten del cos.",
+                    "potencia": 45,
+                    "contacte": true
+                },
+                {
+                    "nom": "Drenados",
+                    "descripcio": "Absorbeix vida del rival cada torn.",
+                    "potencia": 0,
+                    "contacte": false
+                }
+            ],
+            "img": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/001.png",
+            "evolucions": [
+                {   
+                    "id": 2,
+                    "nivell": 16
+                },
+                {
+                    "id": 2,
+                    "nivel": 32
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "nom": "Charmander",
+            "tipus": ["Foc"],
+            "pes": "8,5kg",
+            "altura": "0,6 m",
+            "estadistiques": {
+                "velocitat": 4,
+                "fortalesa": 3,
+                "presicio": 3,
+                "resistencia": 3
+            },
+            "moviments": [
+                {
+                    "nom": "Llamarada",
+                    "descripcio": "Llança una gran flama que pot cremar.",
+                    "potencia": 110,
+                    "contacte": false
+                },
+                {
+                    "nom": "Arañazo",
+                    "descripcio": "Ataca amb les urpes.",
+                    "potencia": 40,
+                    "contacte": true
+                }
+            ],
+            "img": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/004.png",
+            "evolucions": [
+                {
+                    "id": 5,
+                    "nivell": 16
+                },
+                {
+                    "id": 6,
+                    "nivell": 36
+                }
+            ]
+        }
+    ]
+}
